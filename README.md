@@ -48,13 +48,16 @@ Technical questions about these files may also be raised through GitHub Issues.
 
 ## Associated study
 
-These materials accompany the manuscript:
+These materials accompany the published article:
 
-*Volumetric Autofluorescence Imaging of Soft and Hard Tissues in Whole Undecalcified Joints Using Line-confocal Cryo-Microscopic Optical Sectioning Tomography.*
+*Volumetric autofluorescence imaging of soft and hard tissues in whole undecalcified joints using line-confocal cryo-micro-optical sectioning tomography.*
 
 Authors: Mingyu Tian, Haoyu Gong, Chuancao Sun, Huijuan Pan, Bolin Lu, Ting Zhu, Qingming Luo, and Jing Yuan.
 
-Please cite the associated study when using these materials in research. Publication details and the DOI will be added when available.
+Published in **PhotoniX**, volume **7**, article **75** (2026).  
+**DOI:** [10.1186/s43074-026-00297-5](https://doi.org/10.1186/s43074-026-00297-5)
+
+Please cite the associated article when using these materials in research.
 
 ## Maintainer
 

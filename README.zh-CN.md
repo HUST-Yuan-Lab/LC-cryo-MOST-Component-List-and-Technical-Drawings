@@ -48,13 +48,16 @@
 
 ## 配套研究
 
-本仓库资料对应稿件：
+本仓库资料对应已发表论文：
 
-*Volumetric Autofluorescence Imaging of Soft and Hard Tissues in Whole Undecalcified Joints Using Line-confocal Cryo-Microscopic Optical Sectioning Tomography.*
+*Volumetric autofluorescence imaging of soft and hard tissues in whole undecalcified joints using line-confocal cryo-micro-optical sectioning tomography.*
 
 作者：Mingyu Tian、Haoyu Gong、Chuancao Sun、Huijuan Pan、Bolin Lu、Ting Zhu、Qingming Luo和Jing Yuan。
 
-在研究中使用这些资料时，请引用配套论文。发表信息和DOI将在可用后补充。
+发表期刊：**PhotoniX**，**2026年，第7卷，文章编号75**。  
+**DOI：** [10.1186/s43074-026-00297-5](https://doi.org/10.1186/s43074-026-00297-5)
+
+在研究中使用这些资料时，请引用上述论文。
 
 ## 维护团队
 
